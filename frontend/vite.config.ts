@@ -8,7 +8,7 @@ export default defineConfig({
   plugins: [vue(), tailwindcss()],
   server: {
     port: 5173,
-    host: true,
+    host: 'localhost',
     proxy: {
       '/api': {
         target: process.env.API_GATEWAY_URL || 'http://localhost:3000',
